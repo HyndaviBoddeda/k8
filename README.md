@@ -157,7 +157,7 @@ git push -u origin main
 
 ## 🧑‍💻 Author
 
-**Sheik**  
+**Hyndavi**  
 💡 DevOps | Kubernetes | Docker | Git | Cloud Automation  
 📦 Real hands-on setup and debugging experience on Windows  
 📬 [Your GitHub Profile or Email Here]
